@@ -6,6 +6,10 @@
 
 Design and download a crisp, print-ready consulting firm flyer right in your browser—no layout software or design experience required. **Consulting Firm Flyer Maker** combines a structured customization sidebar with a live 100% vector preview so advisory practices, financial consultants, HR specialists, and business strategists can personalize every headline, service, highlight, contact line, and scannable QR code before exporting a razor-sharp US Letter or A4 PDF.
 
+Visit [https://printreadytool.com/tools/consulting-firm-flyer-maker](https://printreadytool.com/tools/consulting-firm-flyer-maker) to try out online tool.
+
+![Consulting Firm Flyer Maker](https://static.printreadytool.com/tool-preview/1798458212785-iidmd0.png)
+
 ## Key Features
 
 - **100% Pure Vector PDF Output** — Every emblem, curved frame, business illustration, service icon, line of typography, and QR code module exports as scalable vector graphics for crisp home, office, or print-shop results at any DPI.
@@ -19,21 +23,21 @@ Design and download a crisp, print-ready consulting firm flyer right in your bro
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Low-ink crisp monochrome layout with clean sans-serif typography | Everyday office handouts, laser printing, and quick drafts |
-| **Emerald Teal** | Pro | Deep ocean teal and vibrant emerald executive sweeps with clean white typography | Modern business consultancies, conferences, and client kits |
-| **Executive Navy** | Pro | Boardroom navy and steel blue framing paired with classic serif headings | Financial advisors, corporate governance, and legal-adjacent firms |
-| **Charcoal Gold** | Pro | Obsidian charcoal and champagne gold accents with refined serif display headings | Boutique advisory firms, executive coaching, and luxury B2B services |
+| Theme              | Tier | Visual Style                                                                     | Best For                                                             |
+| ------------------ | ---- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| **Ink Saver**      | Free | Low-ink crisp monochrome layout with clean sans-serif typography                 | Everyday office handouts, laser printing, and quick drafts           |
+| **Emerald Teal**   | Pro  | Deep ocean teal and vibrant emerald executive sweeps with clean white typography | Modern business consultancies, conferences, and client kits          |
+| **Executive Navy** | Pro  | Boardroom navy and steel blue framing paired with classic serif headings         | Financial advisors, corporate governance, and legal-adjacent firms   |
+| **Charcoal Gold**  | Pro  | Obsidian charcoal and champagne gold accents with refined serif display headings | Boutique advisory firms, executive coaching, and luxury B2B services |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -53,18 +57,23 @@ Design and download a crisp, print-ready consulting firm flyer right in your bro
 ## Frequently Asked Questions
 
 ### Does the QR code actually scan when printed?
+
 Yes. The tool automatically encodes your **Website URL** into a genuine, error-corrected vector QR code with a clean white quiet zone. Always scan a single test print with your phone camera before printing in bulk.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch to **Emerald Teal**, **Executive Navy**, or **Charcoal Gold**, customize every field, and inspect the full live layout freely at any time before upgrading, or switch back to **Ink Saver** for free export.
 
 ### Does the exported flyer include a watermark?
+
 Free-tier exports using the free **Ink Saver** theme include a subtle, centered `PrintReadyTool.com` credit at the very bottom edge. Pro accounts remove that credit on free themes, and Pro themes never include a watermark.
 
 ### Which paper size and stock should I use?
+
 Choose **US Letter (8.5 × 11 in)** for North America or **A4 (210 × 297 mm)** for Europe, the UK, Australia, and most other regions. Printing at **100% / Actual Size** on 32–80 lb (120–220 gsm) matte or satin brochure paper delivers crisp, executive-grade results.
 
 ### Are my flyer edits saved automatically?
+
 Yes. All text fields, selected emblems, illustration presets, service icons, QR settings, paper size, and theme choices save locally in your browser and restore automatically on your next visit—no account required.
 
 ## Keywords
